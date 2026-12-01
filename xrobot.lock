@@ -84,9 +84,9 @@ modules:
     repo: https://github.com/QDU-Robomaster/DR16.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: 79c22deb4187f5af4225077fe19434bd81835171
+    commit: 52e2bd12d98b9a02da2c87009417b1d388ee3b08
   QDU-Robomaster/Dart:
     repo: https://github.com/QDU-Robomaster/Dart.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
@@ -224,6 +224,6 @@ modules:
     repo: https://github.com/xrobot-org/SharedTopicClient.git
     source: https://xrobot.work/xrobot-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: 157d8bc1e5d45cb35526b8892046f23ae33947ab
+    commit: 8ffee134e2fd2f8d25b83a0cc0da841f59d8ef69
