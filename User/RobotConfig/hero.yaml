@@ -169,7 +169,7 @@ modules:
       - can_bus: can1
       - param:
           model: DMMotor::Model::MOTOR_DM4310
-          reverse: true
+          reverse: false
           can_id: 1
   - module: QDU-Robomaster/DMMotor
     id: motor_yaw
@@ -344,14 +344,14 @@ modules:
           pid_yaw_omega: '{.p = 4.0}'
           pid_pit_angle: '{.p = 20.0, .cycle = true}'
           pid_pit_omega: '{.p = 4.0, .out_limit = 10.0}'
-          pit_max_angle: 1.33
-          pit_min_angle: 0.52
+          pit_max_angle: 5.7632
+          pit_min_angle: 4.9532
           pit_lc: 0.0
           pit_theta: 0.0
           yaw_k: 0.0
           j_pit: 0.0
           j_yaw: 0.0
-          pit_zero: 0.6
+          pit_zero: 5.6832
           yaw_zero: 5.4546
           patrol_range: 0.0
           patrol_omega: 0.0
