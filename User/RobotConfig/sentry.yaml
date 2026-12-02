@@ -118,7 +118,7 @@ modules:
       - can_bus: can1
       - param:
           model: RMMotor::Model::MOTOR_GM6020
-          reverse: false
+          reverse: true
           feedback_id: 521
   - module: QDU-Robomaster/Gimbal
     id: gimbal
@@ -133,14 +133,14 @@ modules:
           pid_yaw_omega: '{.p = 2.0}'
           pid_pit_angle: '{.p = 90.0, .d = 0.003, .cycle = true}'
           pid_pit_omega: '{.p = 0.47}'
-          pit_max_angle: 1.8
-          pit_min_angle: 0.5
+          pit_max_angle: 5.7832
+          pit_min_angle: 4.4832
           pit_lc: 0.6
-          pit_theta: -0.1
+          pit_theta: 0.1
           yaw_k: 0.0
           j_pit: 0.014
           j_yaw: 0.03
-          pit_zero: 0.8
+          pit_zero: 5.4832
           yaw_zero: 2.80320096
           patrol_range: 455.0
           patrol_omega: 0.01

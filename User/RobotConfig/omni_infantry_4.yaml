@@ -127,7 +127,7 @@ modules:
       - can_bus: can2
       - param:
           model: RMMotor::Model::MOTOR_GM6020
-          reverse: true
+          reverse: false
           feedback_id: 522
   - module: QDU-Robomaster/DMMotor
     id: motor_yaw
@@ -240,14 +240,14 @@ modules:
           pid_yaw_omega: '{.p = 2.95}'
           pid_pit_angle: '{.p = 10.0, .cycle = true}'
           pid_pit_omega: '{.p = 0.9}'
-          pit_max_angle: 0.4665
-          pit_min_angle: 6.15
+          pit_max_angle: 0.1332
+          pit_min_angle: 5.8167
           pit_lc: 0.0
           pit_theta: 0.0
           yaw_k: 0.0
           j_pit: 0.01
           j_yaw: 0.0
-          pit_zero: 6.28
+          pit_zero: 0.0032
           yaw_zero: 2.89073563
           patrol_range: 0.0
           patrol_omega: 0.0

@@ -86,7 +86,7 @@ modules:
     requested: same-or-dev
     resolved_ref: dev
     ref_kind: branch
-    commit: 52e2bd12d98b9a02da2c87009417b1d388ee3b08
+    commit: 4eedae8f49954ba676db21b63370a27410d10fa4
   QDU-Robomaster/Dart:
     repo: https://github.com/QDU-Robomaster/Dart.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
@@ -105,9 +105,9 @@ modules:
     repo: https://github.com/QDU-Robomaster/Gimbal.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: 502a9dba7737cd37cd2f48da901a76e9583d5ed2
+    commit: 0dd0ca73d4944b26299e2fb58ff3c82631902788
   QDU-Robomaster/HeroLauncher:
     repo: https://github.com/QDU-Robomaster/HeroLauncher.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
@@ -182,9 +182,9 @@ modules:
     repo: https://github.com/QDU-Robomaster/VT13.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: 7927154b47f5da7bab47e86da098705a8d4e26ae
+    commit: 9f94029bd51c487efb58b057be06b6ac7fc96509
   xrobot-org/BMI088:
     repo: https://github.com/xrobot-org/BMI088.git
     source: https://xrobot.work/xrobot-modules/index.yaml
