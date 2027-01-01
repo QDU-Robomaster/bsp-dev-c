@@ -6,3 +6,4 @@ modules:
       - blink_cycle: 250
 settings:
   monitor_sleep_ms: 1000
+  stoppable: false

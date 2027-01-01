@@ -74,6 +74,7 @@ modules:
       - chassis_cmd_topic_name: "chassis_cmd"
       - gimbal_cmd_topic_name: "gimbal_cmd"
       - launcher_cmd_topic_name: "launcher_cmd"
+      - arm_cmd_topic_name: "arm_cmd"
   - module: QDU-Robomaster/DR16
     id: dr16
     args:
@@ -151,3 +152,4 @@ modules:
       - event_binding_groups: '{{{{"dr16", DR16::SwitchPos::DR16_SW_R_POS_TOP, "dart", Dart::DartMode::YAW_COMMON}, {"dr16", DR16::SwitchPos::DR16_SW_R_POS_MID, "dart", Dart::DartMode::RELAX}, {"dr16", DR16::SwitchPos::DR16_SW_R_POS_BOT, "dart", Dart::DartMode::GAME}}}}'
 settings:
   monitor_sleep_ms: 1000
+  stoppable: false
