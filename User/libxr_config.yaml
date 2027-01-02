@@ -1,4 +1,4 @@
-generator: ca997892e7c4e19a2551cea7d92a667ac11f3ea0
+generator: 6.0.2
 terminal_source: usb_otg_fs_cdc
 software_timer:
   priority: 2
