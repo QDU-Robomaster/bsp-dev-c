@@ -1,4 +1,4 @@
-generator: 6.0.1
+generator: 6.0.2
 terminal_source: usb_otg_fs_cdc
 software_timer:
   priority: 2
@@ -12,15 +12,12 @@ SPI:
 I2C:
   i2c1:
     buffer_size: 32
-    dma_enable_min_size: 3
     dma_section: ''
   i2c2:
     buffer_size: 32
-    dma_enable_min_size: 3
     dma_section: ''
   i2c3:
     buffer_size: 32
-    dma_enable_min_size: 3
     dma_section: ''
 USART:
   usart1:
@@ -64,7 +61,7 @@ USB:
       interface: XRobot Terminal
     vid: 7504
     pid: 24985
-    bcd: 62471
+    bcd: 256
     manufacturer: QDU-Future
     product: MainCtrl
     serial: QDU-Future-MainCtrl-
@@ -87,7 +84,7 @@ USB:
       interface: XRobot Aux
     vid: 7504
     pid: 24985
-    bcd: 62471
+    bcd: 256
     manufacturer: QDU-Future
     product: MainCtrl
     serial: QDU-Future-MainCtrl-

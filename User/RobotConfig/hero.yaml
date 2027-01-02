@@ -60,6 +60,7 @@ modules:
       - chassis_cmd_topic_name: "chassis_cmd"
       - gimbal_cmd_topic_name: "gimbal_cmd"
       - launcher_cmd_topic_name: "launcher_cmd"
+      - arm_cmd_topic_name: "arm_cmd"
   - module: QDU-Robomaster/DR16
     id: dr16
     args:
@@ -168,17 +169,27 @@ modules:
     args:
       - can_bus: can1
       - param:
-          model: DMMotor::Model::MOTOR_DM4310
-          reverse: false
           can_id: 1
+          feedback_id: 0
+          reverse: false
+          control_type: DMMotorConfig::ControlType::MIT
+          p_max: 12.5f
+          v_max: 30.0f
+          t_max: 10.0f
+          pvt_max_torque: 0.0f
   - module: QDU-Robomaster/DMMotor
     id: motor_yaw
     args:
       - can_bus: can2
       - param:
-          model: DMMotor::Model::MOTOR_DM4310
-          reverse: false
           can_id: 2
+          feedback_id: 0
+          reverse: false
+          control_type: DMMotorConfig::ControlType::MIT
+          p_max: 12.5f
+          v_max: 30.0f
+          t_max: 10.0f
+          pvt_max_torque: 0.0f
   - module: QDU-Robomaster/RMMotor
     id: motor_wheel_0
     args:
@@ -398,3 +409,4 @@ modules:
       - event_binding_groups: '{{{{"dr16", DR16::SwitchPos::DR16_SW_R_POS_TOP, "launcher", HeroLauncher::LauncherEvent::SET_FRICMODE_RELAX}, {"dr16", DR16::SwitchPos::DR16_SW_R_POS_MID, "launcher", HeroLauncher::LauncherEvent::SET_FRICMODE_RELAX}, {"dr16", DR16::SwitchPos::DR16_SW_R_POS_BOT, "launcher", HeroLauncher::LauncherEvent::SET_FRICMODE_READY}, {"dr16", DR16::SwitchPos::DR16_SW_R_POS_TOP, "gimbal", GimbalEvent::SET_MODE_RELAX}, {"dr16", DR16::SwitchPos::DR16_SW_R_POS_MID, "gimbal", GimbalEvent::SET_MODE_COMMON}, {"dr16", DR16::SwitchPos::DR16_SW_L_POS_TOP, "chassis", Mecanum::ChassisMode::RELAX}, {"dr16", DR16::SwitchPos::DR16_SW_L_POS_MID, "chassis", Mecanum::ChassisMode::FOLLOW}, {"dr16", DR16::SwitchPos::DR16_SW_L_POS_BOT, "chassis", Mecanum::ChassisMode::FOLLOW}, {"dr16", DR16::SwitchPos::DR16_SW_L_POS_MID, "cmd", CMD::Mode::CMD_OP_CTRL}, {"dr16", DR16::SwitchPos::DR16_SW_L_POS_BOT, "cmd", CMD::Mode::CMD_AUTO_CTRL}, {"dr16", DR16::Key::KEY_R_PRESS, "cmd", CMD::Mode::CMD_AUTO_CTRL}, {"dr16", DR16::Key::KEY_R_RELEASE, "cmd", CMD::Mode::CMD_OP_CTRL}, {"dr16", DR16::Key::KEY_E, "gimbal", GimbalEvent::SET_MODE_COMMON}, {"dr16", DR16::Key::KEY_E, "chassis", Mecanum::ChassisMode::FOLLOW}, {"dr16", DR16::Key::KEY_Q, "gimbal", GimbalEvent::SET_MODE_COMMON}, {"dr16", DR16::Key::KEY_Q, "chassis", Mecanum::ChassisMode::ROTOR}, {"dr16", DR16::Key::KEY_C, "launcher", HeroLauncher::LauncherEvent::SET_FRICMODE_READY}, {"dr16", DR16::Key::KEY_X, "chassis", Mecanum::ChassisMode::TRACK_START}, {"dr16", DR16::Key::KEY_R, "minigimbal", MiniGimbalEvent::SET_MODE_COMMON}, {"dr16", DR16::Key::KEY_F, "minigimbal", MiniGimbalEvent::SET_MODE_LOB}, {"dr16", DR16::Key::KEY_G, "minigimbal", MiniGimbalEvent::SET_SCOPE_CLOSE}, {"dr16", DR16::Key::KEY_G, "gimbal", GimbalEvent::SET_MODE_COMMON}, {"dr16", DR16::Key::KEY_B, "minigimbal", MiniGimbalEvent::SET_SCOPE_OPEN}, {"dr16", DR16::Key::KEY_B, "gimbal", GimbalEvent::SET_MODE_LOW_SENSITIVITY}}}}'
 settings:
   monitor_sleep_ms: 1000
+  stoppable: false

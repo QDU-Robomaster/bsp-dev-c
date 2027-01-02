@@ -129,7 +129,7 @@ Each robot is built from the same firmware project with a different configuratio
 ```bash
 git clone --recursive https://github.com/QDU-Robomaster/bsp-dev-c.git
 cd bsp-dev-c
-pip install xrobot==1.0.0 libxr==6.0.0
+pip install xrobot==1.0.2 libxr==6.0.2
 xrobot setup
 xrobot gen -c User/RobotConfig/hero.yaml
 cmake --preset debug

@@ -83,6 +83,7 @@ modules:
       - chassis_cmd_topic_name: "chassis_cmd"
       - gimbal_cmd_topic_name: "gimbal_cmd"
       - launcher_cmd_topic_name: "launcher_cmd"
+      - arm_cmd_topic_name: "arm_cmd"
   - module: QDU-Robomaster/DR16
     id: dr16
     args:
@@ -109,9 +110,14 @@ modules:
     args:
       - can_bus: can2
       - param:
-          model: DMMotor::Model::MOTOR_DM4310
-          reverse: false
           can_id: 1
+          feedback_id: 0
+          reverse: false
+          control_type: DMMotorConfig::ControlType::MIT
+          p_max: 12.5f
+          v_max: 30.0f
+          t_max: 10.0f
+          pvt_max_torque: 0.0f
   - module: QDU-Robomaster/RMMotor
     id: motor_pit
     args:
@@ -355,3 +361,4 @@ modules:
       - topic_configs: '{"gimbal_gyro", "gimbal_accl", "ahrs_quaternion", "camera_sync_result", "robot_game_ref"}'
 settings:
   monitor_sleep_ms: 1000
+  stoppable: false
