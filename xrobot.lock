@@ -56,49 +56,49 @@ modules:
     repo: https://github.com/QDU-Robomaster/CMD.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: 37b7700e9cce3ee74601d9fdcb67961792a21359
+    commit: 5ba165f0ebd4992bc8945abc1437cb88937ba180
   QDU-Robomaster/CameraSync:
     repo: https://github.com/QDU-Robomaster/CameraSync.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: 6cb451df977f85d05156fa2b22df9cd5301924ca
+    commit: de20f6aeab7b79137fdcaa637609215ac9bc1924
   QDU-Robomaster/Chassis:
     repo: https://github.com/QDU-Robomaster/Chassis.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: 32761d015294031f3d5ac8326b1a394c796302a9
+    commit: 1f71f4c6cf5d2d298a49ea28112101468846ba08
   QDU-Robomaster/DMMotor:
     repo: https://github.com/QDU-Robomaster/DMMotor.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: 7f1dc12abc8b05993671befcb8f1bba694755f5b
+    commit: 5d5dc93494ed8b4571d69e5ed100622a4b6bd6c4
   QDU-Robomaster/DR16:
     repo: https://github.com/QDU-Robomaster/DR16.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
     resolved_ref: dev
     ref_kind: branch
-    commit: 4eedae8f49954ba676db21b63370a27410d10fa4
+    commit: 721a40a5cbbfc26ccf86c3d28de803cb6ee34451
   QDU-Robomaster/Dart:
     repo: https://github.com/QDU-Robomaster/Dart.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
     commit: 249326bfbc7aa42e6460302dafa0e871770eb596
   QDU-Robomaster/EventBinder:
     repo: https://github.com/QDU-Robomaster/EventBinder.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
     commit: 3d4adde3a7c10152a6a0b6c67738b88c972bd675
   QDU-Robomaster/Gimbal:
@@ -107,75 +107,75 @@ modules:
     requested: same-or-dev
     resolved_ref: dev
     ref_kind: branch
-    commit: 0dd0ca73d4944b26299e2fb58ff3c82631902788
+    commit: 7eb88b5cc3611e811fc0fa20f3e9b3458d12d302
   QDU-Robomaster/HeroLauncher:
     repo: https://github.com/QDU-Robomaster/HeroLauncher.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
     commit: 254179db8c85de49adb51b4ded76023e1646a903
   QDU-Robomaster/HostData:
     repo: https://github.com/QDU-Robomaster/HostData.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: 7fb5d7836383e48e97993216fff158977fe85a58
+    commit: c432ceaeb3019bf6ee079006289f2ac32465aa89
   QDU-Robomaster/InfantryLauncher:
     repo: https://github.com/QDU-Robomaster/InfantryLauncher.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
     commit: 857d18828877165286a19099181e34184db591e6
   QDU-Robomaster/MiniGimbal:
     repo: https://github.com/QDU-Robomaster/MiniGimbal.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: 608447c55f9e33b2bc2f75030907e4f0a227fe51
+    commit: b8b5a80ac28e603911297eedfe582dc898038b2c
   QDU-Robomaster/Motor:
     repo: https://github.com/QDU-Robomaster/Motor.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
     commit: b78274996f93eec611efab2ba7ecc51fbd5672b9
   QDU-Robomaster/PowerControl:
     repo: https://github.com/QDU-Robomaster/PowerControl.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
     commit: 4097e1f6a3fad89126e82b920217961286966d84
   QDU-Robomaster/RMMotor:
     repo: https://github.com/QDU-Robomaster/RMMotor.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
     commit: e9d5fa3748cd984777a9fabdce40062d610660b2
   QDU-Robomaster/Referee:
     repo: https://github.com/QDU-Robomaster/Referee.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: 79f8e5ca0afb56eaf2554d760eef67d067bca504
+    commit: 64f10d60335f52747f4e65ad31ab2c2cb68aa9d4
   QDU-Robomaster/SentryProtocol:
     repo: https://github.com/QDU-Robomaster/SentryProtocol.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
     commit: 81b3a8c55a89f6d3fd1787c8468570765f0b9bcb
   QDU-Robomaster/SuperPower:
     repo: https://github.com/QDU-Robomaster/SuperPower.git
     source: https://qdu-robomaster.github.io/qdu-future-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
     commit: aaa8db0d379874d1f90dfcfde1d4b0bbb9d9a05a
   QDU-Robomaster/VT13:
@@ -184,46 +184,46 @@ modules:
     requested: same-or-dev
     resolved_ref: dev
     ref_kind: branch
-    commit: 9f94029bd51c487efb58b057be06b6ac7fc96509
+    commit: cff50c738be67ddcdf9066a5d938c4bdb6994566
   xrobot-org/BMI088:
     repo: https://github.com/xrobot-org/BMI088.git
     source: https://xrobot.work/xrobot-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: e4e64d705f5b61685e629a91e123ad2febe75fc7
+    commit: 20153763f1ca35cf4a06f631405a0913ca8712c0
   xrobot-org/BlinkLED:
     repo: https://github.com/xrobot-org/BlinkLED.git
     source: https://xrobot.work/xrobot-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
     commit: 0ca1620261fea84a3a391ff219199b7bef4d9a1e
   xrobot-org/BuzzerAlarm:
     repo: https://github.com/xrobot-org/BuzzerAlarm.git
     source: https://xrobot.work/xrobot-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
     commit: a7c17cf7b1d10409848c32bd420cb393515e7f27
   xrobot-org/MadgwickAHRS:
     repo: https://github.com/xrobot-org/MadgwickAHRS
     source: https://xrobot.work/xrobot-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
     commit: e98a223b84e44ca8718fe8e68b4b63577ec70499
   xrobot-org/SharedTopic:
     repo: https://github.com/xrobot-org/SharedTopic.git
     source: https://xrobot.work/xrobot-modules/index.yaml
     requested: same-or-dev
-    resolved_ref: master
+    resolved_ref: dev
     ref_kind: branch
-    commit: 6005712610dc754e842482f52fd2c5a335f67d99
+    commit: 157f86871120cc4bde0a99c373892494e5ef9d9e
   xrobot-org/SharedTopicClient:
     repo: https://github.com/xrobot-org/SharedTopicClient.git
     source: https://xrobot.work/xrobot-modules/index.yaml
     requested: same-or-dev
     resolved_ref: dev
     ref_kind: branch
-    commit: 8ffee134e2fd2f8d25b83a0cc0da841f59d8ef69
+    commit: 0ecc2c2981270f7f3f96ea9530376eb2e57dd195
